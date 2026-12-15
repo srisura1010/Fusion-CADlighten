@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "addin",
+  "id": "5220f6f3-d358-46ca-a52a-99139eac4580",
+  "author": "Sri Tech Lab",
+  "description": {
+    "": "CADlighten – automatic pocketing and lightening for flat plates (FRC-style weight reduction). Automatic lightening pockets for flat plates: triangle, hex, square or sketch-rib pockets with edge and hole margins and filleted corners."
+  },
+  "version": "0.2.0",
+  "runOnStartup": true,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
