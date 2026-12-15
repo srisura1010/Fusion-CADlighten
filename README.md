@@ -1,11 +1,11 @@
-# CADlighten – Auto Pocketing for Autodesk Fusion
+# Fusion-CADlighten (Auto Pocketing)
 
 Automatic lightening pockets for flat plates, like the Onshape Lighten / Part Lighten
 FeatureScripts, but in Fusion.
 
 ## Install
 
-1. Unzip so you have a folder named `CADlighten` containing `CADlighten.py`.
+1. Open folder named `CADlighten` containing `CADlighten.py`.
 2. In Fusion: **Utilities > Add-Ins > Scripts and Add-Ins** (Shift+S).
 3. Click **+** next to *My Add-Ins* > **Script or add-in from device**, pick the `CADlighten` folder.
 4. Select it, click **Run**, and tick **Run on Startup**.
